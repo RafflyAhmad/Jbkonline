@@ -1,0 +1,41 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-brand {
+    font-weight: 900;
+}
+
+.Search {
+    padding-right: 60vh;
+    border-block-end-width: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inbox {
+    padding-right: 5%;
+}
+
+.container-footer {
+    height: 10vh;
+    background-color: #0c0909;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.h1-footer {
+    padding-top: 1vh;
+    font-size: 15px;
+    color: rgb(255, 255, 255); 
+}
+
+.p-footer {
+    font-size: 13px;
+    color: #454141;
+}
